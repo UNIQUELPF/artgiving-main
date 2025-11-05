@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Award Stage</title>
+  <desc id="desc">Warm-toned award stage scene.</desc>
+  <rect width="960" height="540" fill="#7c2d12"/>
+  <path d="M0 360 Q240 320 480 340 Q720 360 960 320 L960 540 L0 540 Z" fill="#f97316" opacity="0.55"/>
+  <path d="M0 400 Q240 360 480 380 Q720 400 960 360 L960 540 L0 540 Z" fill="#facc15" opacity="0.4"/>
+  <path d="M200 160 L280 320 H120 Z" fill="#fb7185" opacity="0.6"/>
+  <path d="M480 120 L560 320 H400 Z" fill="#f97316" opacity="0.6"/>
+  <path d="M760 160 L840 320 H680 Z" fill="#facc15" opacity="0.6"/>
+  <circle cx="480" cy="120" r="90" fill="#f97316" opacity="0.35"/>

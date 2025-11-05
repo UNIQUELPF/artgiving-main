@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Wang Tianlan Portrait</title>
+  <desc id="desc">Lotus-inspired soft portrait.</desc>
+  <defs>
+    <linearGradient id="portrait-lotus" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9a8d4"/>
+      <stop offset="100%" stop-color="#f472b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="#fdf2f8"/>
+  <circle cx="160" cy="124" r="64" fill="url(#portrait-lotus)" opacity="0.85"/>
+  <path d="M64 292 Q160 236 256 292" stroke="#f472b6" stroke-width="24" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <circle cx="132" cy="118" r="12" fill="#fdf2f8"/>
+  <circle cx="188" cy="118" r="12" fill="#fdf2f8"/>
+  <path d="M134 172 Q160 190 186 172" stroke="#fdf2f8" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.7"/>
+</svg>

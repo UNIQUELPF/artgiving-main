@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Award Trophy Presentation</title>
+  <desc id="desc">Stylized scene of an award presentation during the Harmony Awards.</desc>
+  <rect width="960" height="540" fill="#7c2d12"/>
+  <path d="M0 420 C200 360 360 380 480 360 C600 340 760 380 960 340 L960 540 L0 540 Z" fill="#f59e0b" opacity="0.6"/>
+  <g opacity="0.7">
+    <path d="M220 420 Q260 320 300 320 Q340 320 380 420 Z" fill="#fb7185"/>
+    <path d="M380 420 Q420 290 460 290 Q500 290 540 420 Z" fill="#f97316"/>
+    <path d="M540 420 Q580 310 620 310 Q660 310 700 420 Z" fill="#facc15"/>
+  </g>
+  <circle cx="352" cy="180" r="70" fill="#fb7185" opacity="0.4"/>
+  <circle cx="608" cy="160" r="70" fill="#facc15" opacity="0.4"/>

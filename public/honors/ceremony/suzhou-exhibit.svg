@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Suzhou Award Exhibition</title>
+  <desc id="desc">Exhibition scene with artworks and data displays.</desc>
+  <rect width="960" height="540" fill="#0f172a"/>
+  <rect x="80" y="140" width="220" height="260" rx="24" fill="#38bdf8" opacity="0.6"/>
+  <rect x="360" y="120" width="220" height="280" rx="24" fill="#1d4ed8" opacity="0.6"/>
+  <rect x="640" y="160" width="220" height="240" rx="24" fill="#c084fc" opacity="0.6"/>
+  <path d="M0 420 L960 420 L960 540 L0 540 Z" fill="#1e293b"/>
+  <path d="M80 420 L300 420 L240 480 L120 480 Z" fill="#0ea5e9" opacity="0.4"/>
+  <path d="M360 420 L580 420 L520 500 L420 500 Z" fill="#38bdf8" opacity="0.4"/>
+  <path d="M640 420 L860 420 L820 500 L680 500 Z" fill="#94a3b8" opacity="0.4"/>

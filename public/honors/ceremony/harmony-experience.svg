@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Award Experience Zone</title>
+  <desc id="desc">Interactive experience area with art therapy installations.</desc>
+  <rect width="960" height="540" fill="#7c2d12"/>
+  <rect x="120" y="160" width="220" height="240" rx="28" fill="#fbcfe8" opacity="0.7"/>
+  <rect x="380" y="120" width="220" height="280" rx="28" fill="#f97316" opacity="0.6"/>
+  <rect x="640" y="180" width="220" height="220" rx="28" fill="#fde68a" opacity="0.6"/>
+  <path d="M120 420 L340 420 L300 500 L160 500 Z" fill="#fb7185" opacity="0.4"/>
+  <path d="M380 420 L600 420 L560 520 L420 520 Z" fill="#f97316" opacity="0.4"/>
+  <path d="M640 420 L860 420 L820 500 L680 500 Z" fill="#facc15" opacity="0.4"/>
+  <circle cx="490" cy="160" r="60" fill="#fde68a" opacity="0.4"/>

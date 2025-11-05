@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Ink River Placeholder</title>
+  <desc id="desc">Minimal ink landscape placeholder for the artwork “墨河澄流”.</desc>
+  <defs>
+    <linearGradient id="ink-river-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f7f9" />
+      <stop offset="100%" stop-color="#e6e7ec" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#ink-river-sky)" />
+  <path d="M0 520 C200 460 400 480 600 440 C820 400 1000 340 1200 360 L1200 800 L0 800 Z" fill="#1f2937" opacity="0.45" />
+  <path d="M0 480 C220 420 420 420 640 380 C880 340 1040 280 1200 300 L1200 800 L0 800 Z" fill="#111827" opacity="0.35" />
+  <path d="M0 600 C200 560 360 560 540 540 C740 520 940 560 1200 520 L1200 800 L0 800 Z" fill="#111827" opacity="0.3" />
+  <path d="M120 640 Q360 600 600 620 T1080 640" fill="none" stroke="#ccd1dd" stroke-width="36" stroke-linecap="round" opacity="0.6" />
+  <path d="M180 600 Q420 580 660 600 T1140 620" fill="none" stroke="#aeb5c5" stroke-width="18" stroke-linecap="round" opacity="0.55" />
+  <path d="M260 660 Q500 640 760 660 T1180 670" fill="none" stroke="#e2e5ef" stroke-width="12" stroke-linecap="round" opacity="0.7" />
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Urban Silk Award Artwork</title>
+  <desc id="desc">Abstract woven pattern symbolizing the award-winning installation.</desc>
+  <rect width="480" height="360" rx="36" fill="#ede9fe"/>
+  <rect x="90" y="80" width="120" height="200" rx="36" fill="#a855f7" opacity="0.4"/>
+  <rect x="200" y="60" width="120" height="240" rx="48" fill="#6366f1" opacity="0.4"/>
+  <rect x="270" y="110" width="120" height="200" rx="36" fill="#38bdf8" opacity="0.3"/>
+  <path d="M60 260 L420 100" stroke="#c4b5fd" stroke-width="16" stroke-linecap="round" opacity="0.5"/>
+  <path d="M60 300 L420 140" stroke="#818cf8" stroke-width="16" stroke-linecap="round" opacity="0.5"/>
+</svg>

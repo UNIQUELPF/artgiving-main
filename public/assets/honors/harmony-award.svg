@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Award Placeholder</title>
+  <desc id="desc">Award ceremony placeholder.</desc>
+  <rect width="1200" height="800" fill="#7c2d12" />
+  <path d="M0 560 C220 520 380 540 520 520 C720 500 940 540 1200 500 L1200 800 L0 800 Z" fill="#f59e0b" opacity="0.5" />
+  <path d="M320 560 Q360 400 420 400 Q480 400 520 560 Z" fill="#fb7185" opacity="0.6" />
+  <path d="M520 560 Q560 380 620 380 Q680 380 720 560 Z" fill="#f97316" opacity="0.6" />
+  <path d="M720 560 Q760 420 820 420 Q880 420 920 560 Z" fill="#facc15" opacity="0.6" />
+</svg>

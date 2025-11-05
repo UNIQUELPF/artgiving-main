@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Data Visualization Certificate</title>
+  <desc id="desc">Certificate with graph motif.</desc>
+  <rect width="220" height="320" rx="32" fill="#e0f2fe"/>
+  <rect x="40" y="60" width="140" height="200" rx="20" fill="#f8fafc" stroke="#38bdf8" stroke-width="6"/>
+  <path d="M70 210 L90 170 L120 200 L150 160" stroke="#38bdf8" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <circle cx="70" cy="210" r="8" fill="#0ea5e9"/>
+  <circle cx="90" cy="170" r="8" fill="#0ea5e9"/>
+  <circle cx="120" cy="200" r="8" fill="#0ea5e9"/>
+  <circle cx="150" cy="160" r="8" fill="#0ea5e9"/>
+  <rect x="80" y="240" width="60" height="20" rx="10" fill="#bae6fd"/>

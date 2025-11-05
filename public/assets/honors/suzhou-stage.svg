@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Suzhou Stage Placeholder</title>
+  <desc id="desc">Stylised stage lighting placeholder.</desc>
+  <rect width="1200" height="800" fill="#0f172a" />
+  <path d="M0 520 Q300 460 600 500 T1200 480 L1200 800 L0 800 Z" fill="#1d4ed8" opacity="0.5" />
+  <path d="M200 140 L440 520" stroke="#38bdf8" stroke-width="120" stroke-linecap="round" stroke-opacity="0.4" />
+  <path d="M700 120 L960 520" stroke="#f472b6" stroke-width="120" stroke-linecap="round" stroke-opacity="0.4" />
+</svg>

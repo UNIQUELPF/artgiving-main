@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Peak Placeholder</title>
+  <desc id="desc">Mountain landscape placeholder for “青岚叠嶂”.</desc>
+  <defs>
+    <linearGradient id="azure-sky" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#1d4ed8" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#azure-sky)" />
+  <path d="M0 580 C200 540 320 520 480 540 C640 560 780 600 960 600 C1100 600 1200 580 1200 580 L1200 800 L0 800 Z" fill="#0f172a" opacity="0.35" />
+  <path d="M0 540 C220 500 420 460 640 520 C820 560 1020 540 1200 520 L1200 800 L0 800 Z" fill="#1e3a8a" opacity="0.45" />
+  <path d="M0 500 C260 440 520 420 760 460 C960 500 1100 460 1200 420 L1200 800 L0 800 Z" fill="#2563eb" opacity="0.35" />
+</svg>

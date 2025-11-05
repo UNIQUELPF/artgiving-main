@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Oceanlink Alliance Logo</title>
+  <desc id="desc">Ocean wave with coral motif.</desc>
+  <defs>
+    <linearGradient id="ocean-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c4a6e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="36" fill="#dbeafe"/>
+  <path d="M36 132 C64 116 92 120 120 132 C148 144 176 140 176 140" stroke="url(#ocean-gradient)" stroke-width="24" stroke-linecap="round" fill="none"/>
+  <path d="M60 90 C80 76 104 74 124 84 C144 94 164 90 172 86" stroke="url(#ocean-gradient)" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M84 152 C92 138 116 120 130 118 C140 118 152 126 156 140" stroke="#0ea5e9" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <circle cx="80" cy="82" r="12" fill="#f1f5f9"/>
+  <circle cx="108" cy="70" r="8" fill="#f1f5f9"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Gold Trophy Placeholder</title>
+  <desc id="desc">Gold trophy icon placeholder.</desc>
+  <defs>
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#f97316" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="#fff7ed" rx="32" />
+  <path d="M80 80 H240 V140 C240 200 200 240 160 240 C120 240 80 200 80 140 Z" fill="url(#goldGradient)" />
+  <rect x="130" y="240" width="60" height="40" fill="#fcd34d" />
+  <rect x="100" y="280" width="120" height="20" fill="#f97316" opacity="0.6" />
+</svg>

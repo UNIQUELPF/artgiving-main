@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Lin Xiaoyan Portrait</title>
+  <desc id="desc">Abstract portrait placeholder in cool ink tones.</desc>
+  <defs>
+    <linearGradient id="portrait-ink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="#e2e8f0"/>
+  <circle cx="160" cy="128" r="64" fill="url(#portrait-ink)" opacity="0.85"/>
+  <path d="M64 292 Q160 232 256 292" stroke="#1d4ed8" stroke-width="28" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <circle cx="130" cy="120" r="12" fill="#f8fafc"/>
+  <circle cx="190" cy="120" r="12" fill="#f8fafc"/>
+  <path d="M128 172 Q160 188 192 172" stroke="#f8fafc" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.7"/>
+</svg>

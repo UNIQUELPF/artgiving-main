@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Ink River Landscape</title>
+  <desc id="desc">Layered Chinese ink landscape with mountains, river and mist.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f7f7"/>
+      <stop offset="100%" stop-color="#e5e5e5"/>
+    </linearGradient>
+    <linearGradient id="mountain1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="mountain2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#1f2937" stop-opacity="0.3"/>
+    </linearGradient>
+    <linearGradient id="mountain3" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <path d="M0 550 C160 480 320 520 480 480 C640 440 840 360 1200 420 L1200 800 L0 800 Z" fill="#0f172a" opacity="0.25"/>
+  <path d="M0 520 C200 430 360 460 540 420 C720 380 900 300 1200 360 L1200 800 L0 800 Z" fill="url(#mountain1)"/>
+  <path d="M0 460 C220 380 420 400 600 360 C780 320 980 260 1200 300 L1200 800 L0 800 Z" fill="url(#mountain2)"/>
+  <path d="M0 420 C240 340 460 340 660 300 C860 260 1040 220 1200 240 L1200 800 L0 800 Z" fill="url(#mountain3)"/>
+  <path d="M0 660 C200 610 360 620 520 600 C680 580 840 530 1200 560 L1200 800 L0 800 Z" fill="#0f172a" opacity="0.3"/>
+  <path d="M80 640 Q320 580 560 620 T1160 640" fill="none" stroke="#cbd5f5" stroke-width="40" stroke-linecap="round" opacity="0.6"/>
+  <path d="M160 620 Q340 600 520 610 T1040 630" fill="none" stroke="#94a3b8" stroke-width="22" stroke-linecap="round" opacity="0.45"/>
+  <path d="M260 650 Q440 640 580 650 T960 660" fill="none" stroke="#e2e8f0" stroke-width="14" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="220" cy="520" r="36" fill="#cbd5f5" opacity="0.6"/>
+  <circle cx="980" cy="470" r="28" fill="#dbeafe" opacity="0.5"/>
+</svg>

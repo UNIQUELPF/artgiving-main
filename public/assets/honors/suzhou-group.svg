@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Suzhou Group Placeholder</title>
+  <desc id="desc">Silhouette group placeholder.</desc>
+  <rect width="1200" height="800" fill="#0f172a" />
+  <path d="M0 560 C200 520 360 540 520 520 C720 500 920 540 1200 500 L1200 800 L0 800 Z" fill="#1e293b" />
+  <path d="M160 560 Q200 420 260 420 Q320 420 360 560 Z" fill="#38bdf8" opacity="0.6" />
+  <path d="M360 560 Q400 380 460 380 Q520 380 560 560 Z" fill="#38bdf8" opacity="0.6" />
+  <path d="M560 560 Q600 360 660 360 Q720 360 760 560 Z" fill="#38bdf8" opacity="0.6" />
+  <path d="M760 560 Q800 400 860 400 Q920 400 960 560 Z" fill="#38bdf8" opacity="0.6" />
+</svg>

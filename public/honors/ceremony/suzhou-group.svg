@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Suzhou Award Group Photo</title>
+  <desc id="desc">Group photo stylized with silhouettes.</desc>
+  <rect width="960" height="540" fill="#0f172a"/>
+  <path d="M0 420 C160 360 320 380 480 360 C640 340 800 380 960 340 L960 540 L0 540 Z" fill="#1e293b"/>
+  <g fill="#38bdf8" opacity="0.65">
+    <path d="M120 420 Q160 320 200 320 Q240 320 280 420 Z"/>
+    <path d="M280 420 Q320 300 360 300 Q400 300 440 420 Z"/>
+    <path d="M440 420 Q480 280 520 280 Q560 280 600 420 Z"/>
+    <path d="M600 420 Q640 310 680 310 Q720 310 760 420 Z"/>
+    <path d="M760 420 Q800 340 840 340 Q880 340 920 420 Z"/>
+  </g>
+  <circle cx="480" cy="160" r="100" fill="#facc15" opacity="0.3"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Ocean Whisper Placeholder</title>
+  <desc id="desc">Ocean wave placeholder for “海语微澜”.</desc>
+  <defs>
+    <linearGradient id="ocean-whisper-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#023047" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="ocean-wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.5" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#ocean-whisper-sky)" />
+  <path d="M0 600 C200 560 360 560 540 540 C740 520 900 520 1200 500 L1200 800 L0 800 Z" fill="#0f172a" opacity="0.35" />
+  <path d="M0 560 C220 520 420 500 640 520 C820 540 1040 520 1200 500 L1200 800 L0 800 Z" fill="url(#ocean-wave)" />
+</svg>

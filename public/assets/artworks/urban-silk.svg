@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Urban Silk Placeholder</title>
+  <desc id="desc">Textile-inspired gradient placeholder for “光脉织城”.</desc>
+  <defs>
+    <linearGradient id="urban-silk-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf2f8" />
+      <stop offset="100%" stop-color="#ede9fe" />
+    </linearGradient>
+    <linearGradient id="urban-silk-thread" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#urban-silk-bg)" />
+  <path d="M120 180 C320 360 520 260 740 420 C920 550 1080 420 1140 480" fill="none" stroke="url(#urban-silk-thread)" stroke-width="70" stroke-linecap="round" opacity="0.75" />
+  <path d="M140 280 C320 420 520 360 760 520 C920 620 1080 520 1160 600" fill="none" stroke="#22d3ee" stroke-width="60" stroke-linecap="round" opacity="0.55" />
+</svg>

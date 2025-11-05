@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Urban Silk Installation</title>
+  <desc id="desc">Textile installation with woven threads and light beams over a city grid.</desc>
+  <defs>
+    <linearGradient id="night" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="threadPurple" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="threadTeal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="lightBeam" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#night)"/>
+  <g stroke="#1e293b" stroke-width="2" opacity="0.3">
+    <rect x="100" y="140" width="1000" height="520" fill="none" rx="40"/>
+    <path d="M100 240 H1100"/>
+    <path d="M100 360 H1100"/>
+    <path d="M100 480 H1100"/>
+    <path d="M100 600 H1100"/>
+    <path d="M300 140 V660"/>
+    <path d="M520 140 V660"/>
+    <path d="M740 140 V660"/>
+    <path d="M960 140 V660"/>
+  </g>
+  <g opacity="0.8">
+    <path d="M220 160 C320 280 420 540 520 640 C620 740 720 620 820 500 C920 380 1020 260 1100 240" fill="none" stroke="url(#threadPurple)" stroke-width="42" stroke-linecap="round"/>
+    <path d="M160 220 C300 360 460 540 620 560 C760 580 900 420 1040 260" fill="none" stroke="url(#threadTeal)" stroke-width="36" stroke-linecap="round" stroke-opacity="0.85"/>
+    <path d="M220 620 C360 560 520 540 660 520 C820 500 920 440 1040 360" fill="none" stroke="#38bdf8" stroke-width="24" stroke-linecap="round" stroke-opacity="0.6"/>
+  </g>
+  <path d="M680 140 L1040 500" stroke="url(#lightBeam)" stroke-width="80" stroke-linecap="round" stroke-opacity="0.55"/>
+  <path d="M360 200 L760 640" stroke="url(#lightBeam)" stroke-width="60" stroke-linecap="round" stroke-opacity="0.35"/>
+  <circle cx="320" cy="360" r="36" fill="#a855f7" opacity="0.7"/>
+  <circle cx="960" cy="420" r="42" fill="#22d3ee" opacity="0.6"/>
+  <circle cx="600" cy="540" r="28" fill="#facc15" opacity="0.5"/>
+</svg>

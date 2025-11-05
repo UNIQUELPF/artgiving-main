@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Riverlight Foundation Logo</title>
+  <desc id="desc">Abstract river and light rays.</desc>
+  <defs>
+    <linearGradient id="river-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="36" fill="#e0f2fe"/>
+  <path d="M36 148 Q60 138 84 140 Q108 142 132 134 Q156 126 180 128" stroke="url(#river-gradient)" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M36 108 Q64 90 92 96 Q120 102 148 88 Q176 74 180 78" stroke="url(#river-gradient)" stroke-width="20" stroke-linecap="round" fill="none" opacity="0.7"/>
+  <path d="M100 28 L84 76 H116 Z" fill="#fde68a" opacity="0.8"/>
+  <path d="M92 76 L100 112 L108 76 Z" fill="#facc15" opacity="0.7"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Lotus Light Placeholder</title>
+  <desc id="desc">Lotus themed placeholder for “莲光微澜”.</desc>
+  <defs>
+    <radialGradient id="lotus-bg" cx="50%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0.4" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#fdf2f8" />
+  <circle cx="600" cy="320" r="360" fill="url(#lotus-bg)" />
+  <path d="M600 220 C540 320 520 400 540 480 C560 560 640 560 660 480 C680 400 660 320 600 220 Z" fill="#f472b6" opacity="0.75" />
+  <path d="M600 240 C520 320 500 380 520 440 C540 500 640 500 660 440 C680 380 640 320 600 240 Z" fill="#fb7185" opacity="0.6" />
+</svg>

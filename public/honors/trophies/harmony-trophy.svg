@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Trophy</title>
+  <desc id="desc">Heart-shaped trophy representing the Harmony Award.</desc>
+  <rect width="220" height="320" rx="32" fill="#fef3c7"/>
+  <path d="M60 240 L160 240 L140 280 H80 Z" fill="#facc15"/>
+  <path d="M110 80 C80 40 40 88 70 130 C92 162 110 180 110 180" fill="#fb7185" opacity="0.8"/>
+  <path d="M110 80 C140 40 180 88 150 130 C128 162 110 180 110 180" fill="#f97316" opacity="0.8"/>
+  <path d="M110 180 L90 220 H130 Z" fill="#fde68a"/>

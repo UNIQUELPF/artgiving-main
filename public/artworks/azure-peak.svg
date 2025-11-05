@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Azure Peak Digital Painting</title>
+  <desc id="desc">Algorithmic mountain landscape with layered peaks and mist.</desc>
+  <defs>
+    <linearGradient id="skyGradient" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </linearGradient>
+    <linearGradient id="peakFront" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="peakMid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#1d4ed8" stop-opacity="0.5"/>
+    </linearGradient>
+    <linearGradient id="peakBack" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#skyGradient)"/>
+  <circle cx="900" cy="160" r="110" fill="#bae6fd" opacity="0.45"/>
+  <path d="M0 560 C160 540 260 520 420 540 C600 560 720 600 900 600 C1080 600 1200 580 1200 580 L1200 800 L0 800 Z" fill="#0f172a" opacity="0.35"/>
+  <path d="M0 520 C200 500 360 460 520 500 C720 550 920 540 1200 520 L1200 800 L0 800 Z" fill="url(#peakFront)"/>
+  <path d="M0 470 C220 420 420 400 640 460 C840 520 1040 510 1200 470 L1200 800 L0 800 Z" fill="url(#peakMid)"/>
+  <path d="M0 420 C260 360 520 360 720 420 C940 480 1100 460 1200 420 L1200 800 L0 800 Z" fill="url(#peakBack)"/>
+  <path d="M100 620 Q300 580 520 600 T1080 640" fill="none" stroke="#e0f2fe" stroke-width="26" stroke-linecap="round" opacity="0.5"/>
+  <path d="M160 580 Q380 540 620 560 T1120 600" fill="none" stroke="#bae6fd" stroke-width="18" stroke-linecap="round" opacity="0.6"/>
+  <path d="M240 640 Q440 620 660 630 T1100 660" fill="none" stroke="#93c5fd" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+</svg>

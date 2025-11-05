@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Lotus Light Silk Painting</title>
+  <desc id="desc">Soft silk painting with glowing lotus petals and water reflections.</desc>
+  <defs>
+    <radialGradient id="lotusGlow" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fde68a" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#fbcfe8" stop-opacity="0.1"/>
+    </radialGradient>
+    <linearGradient id="petal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#water)"/>
+  <circle cx="600" cy="320" r="280" fill="url(#lotusGlow)"/>
+  <g opacity="0.8">
+    <path d="M600 200 C540 320 540 420 600 520 C660 420 660 320 600 200 Z" fill="url(#petal)"/>
+    <path d="M600 220 C520 300 500 380 540 450 C580 520 660 520 700 450 C740 380 680 300 600 220 Z" fill="#f9a8d4" opacity="0.85"/>
+    <path d="M600 240 C560 300 520 360 540 420 C560 480 640 480 660 420 C680 360 640 300 600 240 Z" fill="#f472b6" opacity="0.8"/>
+  </g>
+  <path d="M260 520 Q420 460 600 500 T940 520" fill="none" stroke="#fb7185" stroke-width="28" stroke-linecap="round" opacity="0.4"/>
+  <path d="M220 560 Q420 520 600 560 T980 560" fill="none" stroke="#f97316" stroke-width="20" stroke-linecap="round" opacity="0.35"/>
+  <path d="M200 600 Q420 580 600 600 T1000 600" fill="none" stroke="#fef3c7" stroke-width="16" stroke-linecap="round" opacity="0.3"/>
+  <circle cx="420" cy="300" r="34" fill="#fde68a" opacity="0.5"/>
+  <circle cx="840" cy="340" r="28" fill="#facc15" opacity="0.4"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Innovation Medal</title>
+  <desc id="desc">Medal with ribbon for community innovation award.</desc>
+  <rect width="220" height="320" rx="32" fill="#ede9fe"/>
+  <path d="M110 40 L80 120 H140 Z" fill="#6366f1" opacity="0.8"/>
+  <circle cx="110" cy="190" r="70" fill="#a855f7" opacity="0.85"/>
+  <circle cx="110" cy="190" r="48" fill="#fef9c3"/>
+  <path d="M96 260 L110 300 L124 260" stroke="#6366f1" stroke-width="16" stroke-linecap="round"/>
+</svg>

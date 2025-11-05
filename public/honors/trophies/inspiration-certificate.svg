@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Inspiration Certificate</title>
+  <desc id="desc">Certificate representing the inspiration award.</desc>
+  <rect width="220" height="320" rx="32" fill="#fdf2f8"/>
+  <rect x="36" y="52" width="148" height="216" rx="24" fill="#fff7ed" stroke="#f472b6" stroke-width="6"/>
+  <path d="M70 200 L94 160 L118 188 L150 140" stroke="#f472b6" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M88 120 L132 120" stroke="#f97316" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="110" cy="244" r="22" fill="#f472b6"/>
+  <path d="M110 244 L104 260 H116 Z" fill="#f9a8d4"/>

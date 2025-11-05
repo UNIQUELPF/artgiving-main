@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Exhibition Scene Placeholder 2</title>
+  <desc id="desc">Stylised workshop placeholder.</desc>
+  <rect width="1200" height="800" fill="#1f2937" />
+  <rect x="160" y="240" width="260" height="260" rx="28" fill="#22d3ee" opacity="0.45" />
+  <rect x="500" y="200" width="320" height="320" rx="30" fill="#38bdf8" opacity="0.45" />
+  <rect x="880" y="260" width="200" height="240" rx="28" fill="#0ea5e9" opacity="0.45" />
+</svg>

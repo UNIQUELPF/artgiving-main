@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Phoenix Dream Placeholder</title>
+  <desc id="desc">Vibrant abstract placeholder for the oil painting “凰火之梦”.</desc>
+  <defs>
+    <radialGradient id="phoenix-core" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#fde68a" />
+      <stop offset="60%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#db2777" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#phoenix-core)" />
+  <path d="M120 620 Q360 420 520 460 Q720 520 940 340" fill="none" stroke="#f97316" stroke-width="110" stroke-linecap="round" opacity="0.45" />
+  <path d="M180 660 Q420 500 640 540 Q860 580 1080 420" fill="none" stroke="#fb7185" stroke-width="80" stroke-linecap="round" opacity="0.5" />
+  <path d="M260 700 Q500 600 760 640 Q960 680 1120 520" fill="none" stroke="#facc15" stroke-width="60" stroke-linecap="round" opacity="0.55" />
+</svg>

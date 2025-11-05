@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Phoenix Dream Award Artwork</title>
+  <desc id="desc">Flaming gradient to represent the award-winning painting.</desc>
+  <rect width="480" height="360" rx="36" fill="#fee2e2"/>
+  <circle cx="240" cy="180" r="140" fill="#fb7185" opacity="0.35"/>
+  <circle cx="260" cy="140" r="100" fill="#f97316" opacity="0.35"/>
+  <path d="M60 280 Q160 200 240 220 Q320 240 420 160" stroke="#f97316" stroke-width="26" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M120 300 Q200 240 320 260 Q380 270 440 240" stroke="#fb7185" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.6"/>
+</svg>

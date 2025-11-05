@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Heart Trophy Placeholder</title>
+  <desc id="desc">Warm heart-shaped trophy icon.</desc>
+  <rect width="320" height="320" fill="#fff1f2" rx="32" />
+  <path d="M160 120 C140 80 80 80 80 140 C80 200 160 240 160 240 C160 240 240 200 240 140 C240 80 180 80 160 120 Z" fill="#fb7185" />
+  <rect x="135" y="240" width="50" height="35" fill="#fda4af" />
+  <rect x="108" y="278" width="104" height="18" fill="#fb7185" opacity="0.6" />
+</svg>

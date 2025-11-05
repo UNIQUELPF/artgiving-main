@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Harmony Stage Placeholder</title>
+  <desc id="desc">Warm stage lighting placeholder.</desc>
+  <rect width="1200" height="800" fill="#7c2d12" />
+  <path d="M0 540 Q300 500 600 520 T1200 500 L1200 800 L0 800 Z" fill="#f97316" opacity="0.5" />
+  <path d="M240 180 L520 560" stroke="#fb7185" stroke-width="110" stroke-linecap="round" stroke-opacity="0.35" />
+  <path d="M700 160 L960 560" stroke="#facc15" stroke-width="110" stroke-linecap="round" stroke-opacity="0.35" />
+</svg>

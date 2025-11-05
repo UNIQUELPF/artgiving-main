@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">City Light Digital Installation</title>
+  <desc id="desc">Glowing cityscape with light beams and interactive windows.</desc>
+  <defs>
+    <linearGradient id="citySky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="beamBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beamPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#db2777" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#citySky)"/>
+  <g fill="#1e293b">
+    <rect x="120" y="280" width="180" height="360" rx="20"/>
+    <rect x="360" y="220" width="200" height="420" rx="24"/>
+    <rect x="620" y="300" width="160" height="340" rx="18"/>
+    <rect x="820" y="240" width="180" height="400" rx="20"/>
+  </g>
+  <g fill="#facc15" opacity="0.8">
+    <rect x="150" y="320" width="24" height="40"/>
+    <rect x="210" y="380" width="24" height="36"/>
+    <rect x="390" y="260" width="28" height="48"/>
+    <rect x="450" y="340" width="28" height="40"/>
+    <rect x="660" y="340" width="24" height="36"/>
+    <rect x="700" y="420" width="24" height="36"/>
+    <rect x="860" y="300" width="28" height="46"/>
+    <rect x="920" y="380" width="28" height="40"/>
+  </g>
+  <path d="M200 200 L520 560" stroke="url(#beamBlue)" stroke-width="120" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M520 180 L840 540" stroke="url(#beamPink)" stroke-width="110" stroke-linecap="round" stroke-opacity="0.45"/>
+  <path d="M860 180 L1060 460" stroke="url(#beamBlue)" stroke-width="90" stroke-linecap="round" stroke-opacity="0.35"/>
+  <circle cx="480" cy="160" r="80" fill="#f472b6" opacity="0.4"/>
+  <circle cx="900" cy="140" r="60" fill="#38bdf8" opacity="0.45"/>
+  <path d="M120 640 H1080" stroke="#38bdf8" stroke-width="28" stroke-linecap="round" stroke-opacity="0.5"/>
+</svg>

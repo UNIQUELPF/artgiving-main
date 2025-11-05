@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Ink Dance Calligraphy</title>
+  <desc id="desc">Expressive black ink brush strokes depicting dance movement.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f9fafb"/>
+      <stop offset="100%" stop-color="#e5e7eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#paper)"/>
+  <path d="M220 640 C340 520 320 360 460 280 C540 232 640 240 760 320 C880 400 900 520 820 640" fill="none" stroke="#0f172a" stroke-width="60" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+  <path d="M360 620 C420 500 520 420 640 460 C740 490 780 540 760 600" fill="none" stroke="#1f2937" stroke-width="46" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.75"/>
+  <path d="M480 560 C560 460 680 440 760 480" fill="none" stroke="#111827" stroke-width="38" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.7"/>
+  <path d="M640 240 C700 200 780 220 840 300 C900 380 900 460 860 540" fill="none" stroke="#0f172a" stroke-width="52" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.65"/>
+  <path d="M280 520 C340 420 420 360 520 380" fill="none" stroke="#0f172a" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="0.6"/>
+  <circle cx="420" cy="260" r="28" fill="#111827" opacity="0.55"/>
+  <circle cx="880" cy="360" r="24" fill="#1f2937" opacity="0.5"/>
+</svg>

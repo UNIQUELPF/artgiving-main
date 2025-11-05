@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Heron Youth Art Logo</title>
+  <desc id="desc">Stylized heron with mountain backdrop.</desc>
+  <defs>
+    <linearGradient id="heron-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="36" fill="#ecfeff"/>
+  <path d="M60 150 Q100 110 140 150" stroke="#0ea5e9" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M76 150 Q100 130 124 150" stroke="#0ea5e9" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <path d="M132 140 C136 112 122 90 110 90 C92 90 80 110 92 130 C100 142 114 142 132 140 Z" fill="url(#heron-gradient)"/>
+  <circle cx="124" cy="108" r="10" fill="#ecfeff"/>
+  <path d="M80 64 L108 84 L92 100 Z" fill="#bae6fd" opacity="0.7"/>
+</svg>

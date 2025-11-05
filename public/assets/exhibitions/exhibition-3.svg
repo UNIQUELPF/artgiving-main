@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Exhibition Scene Placeholder 3</title>
+  <desc id="desc">Stylised installation placeholder.</desc>
+  <rect width="1200" height="800" fill="#111827" />
+  <path d="M160 520 H1040" stroke="#38bdf8" stroke-width="32" stroke-opacity="0.4" />
+  <rect x="200" y="200" width="220" height="300" rx="26" fill="#fb7185" opacity="0.5" />
+  <rect x="500" y="160" width="260" height="360" rx="28" fill="#facc15" opacity="0.5" />
+  <rect x="840" y="220" width="200" height="300" rx="26" fill="#f472b6" opacity="0.5" />
+</svg>

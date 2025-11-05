@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title desc">
+  <title id="title">Silkroad Cultural Fund Logo</title>
+  <desc id="desc">Abstract silk road path with desert hues.</desc>
+  <defs>
+    <linearGradient id="silkroad-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="36" fill="#fff7ed"/>
+  <path d="M36 148 C64 124 92 130 120 140 C148 150 176 144 176 144" stroke="url(#silkroad-gradient)" stroke-width="20" stroke-linecap="round" fill="none"/>
+  <path d="M40 96 L72 72 L108 88 L148 60 L176 76" stroke="#fbbf24" stroke-width="14" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <circle cx="72" cy="72" r="10" fill="#fcd34d"/>
+  <circle cx="108" cy="88" r="10" fill="#fcd34d"/>
+  <circle cx="148" cy="60" r="10" fill="#fcd34d"/>
+</svg>

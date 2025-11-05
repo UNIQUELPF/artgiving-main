@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Chen Ran Portrait</title>
+  <desc id="desc">Fiber-inspired geometric portrait.</desc>
+  <defs>
+    <linearGradient id="portrait-fiber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="#ede9fe"/>
+  <circle cx="160" cy="124" r="64" fill="url(#portrait-fiber)" opacity="0.85"/>
+  <path d="M64 288 Q160 244 256 288" stroke="#8b5cf6" stroke-width="26" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <rect x="112" y="112" width="96" height="20" rx="10" fill="#f5f3ff" opacity="0.75"/>
+  <rect x="104" y="172" width="112" height="20" rx="10" fill="#f5f3ff" opacity="0.75"/>
+</svg>

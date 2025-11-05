@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Silk Harmony Award Artwork</title>
+  <desc id="desc">Flowing silk ribbons to represent the award-winning installation.</desc>
+  <rect width="480" height="360" rx="36" fill="#fdf2f8"/>
+  <path d="M0 220 Q120 140 240 200 Q360 260 480 180" stroke="#f472b6" stroke-width="30" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <path d="M0 280 Q120 220 240 260 Q360 300 480 220" stroke="#fb7185" stroke-width="26" stroke-linecap="round" fill="none" opacity="0.45"/>
+  <path d="M0 320 Q160 260 320 300 Q400 320 480 280" stroke="#f97316" stroke-width="20" stroke-linecap="round" fill="none" opacity="0.4"/>
+  <circle cx="200" cy="120" r="60" fill="#fbcfe8" opacity="0.6"/>
+  <circle cx="320" cy="120" r="50" fill="#fde68a" opacity="0.5"/>
+</svg>

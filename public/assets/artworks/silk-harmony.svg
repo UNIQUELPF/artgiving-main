@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Silk Harmony Placeholder</title>
+  <desc id="desc">Textile ribbon placeholder for “丝韵共鸣”.</desc>
+  <defs>
+    <linearGradient id="silk-harmony-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7" />
+      <stop offset="100%" stop-color="#fde68a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#silk-harmony-bg)" />
+  <path d="M120 220 C260 360 420 320 600 380 C780 440 940 400 1080 520" fill="none" stroke="#fb7185" stroke-width="70" stroke-linecap="round" opacity="0.6" />
+  <path d="M100 420 C260 500 440 460 660 520 C820 560 1000 520 1140 620" fill="none" stroke="#f97316" stroke-width="60" stroke-linecap="round" opacity="0.55" />
+</svg>

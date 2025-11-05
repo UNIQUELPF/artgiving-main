@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Accompany Medal</title>
+  <desc id="desc">Medal symbolizing companionship and volunteer action.</desc>
+  <rect width="220" height="320" rx="32" fill="#fde68a"/>
+  <path d="M110 50 L80 120 H140 Z" fill="#fb923c" opacity="0.85"/>
+  <circle cx="110" cy="190" r="70" fill="#f97316" opacity="0.9"/>
+  <path d="M70 190 C70 150 150 150 150 190 Q150 230 110 230 Q70 230 70 190 Z" fill="#fef9c3"/>
+  <circle cx="90" cy="180" r="12" fill="#f97316"/>
+  <circle cx="130" cy="180" r="12" fill="#f97316"/>

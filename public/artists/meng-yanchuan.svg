@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Meng Yanchuan Portrait</title>
+  <desc id="desc">Ink dance inspired portrait placeholder.</desc>
+  <defs>
+    <linearGradient id="portrait-dance" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#4b5563"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="#e5e7eb"/>
+  <circle cx="160" cy="122" r="66" fill="url(#portrait-dance)" opacity="0.85"/>
+  <path d="M64 292 Q160 236 256 292" stroke="#1f2937" stroke-width="24" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <path d="M80 228 Q160 188 240 228" stroke="#4b5563" stroke-width="18" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <circle cx="134" cy="118" r="12" fill="#f9fafb"/>
+  <circle cx="186" cy="118" r="12" fill="#f9fafb"/>
+</svg>

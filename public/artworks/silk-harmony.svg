@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Silk Harmony Textile</title>
+  <desc id="desc">Textile art with flowing silk ribbons and woven textures.</desc>
+  <defs>
+    <linearGradient id="background" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <linearGradient id="ribbonPink" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <linearGradient id="ribbonGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="ribbonTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#background)"/>
+  <g opacity="0.4" stroke="#d6d3f0" stroke-width="4">
+    <path d="M120 160 H1080"/>
+    <path d="M120 220 H1080"/>
+    <path d="M120 280 H1080"/>
+    <path d="M120 340 H1080"/>
+    <path d="M120 400 H1080"/>
+    <path d="M120 460 H1080"/>
+    <path d="M120 520 H1080"/>
+    <path d="M120 580 H1080"/>
+    <path d="M120 640 H1080"/>
+  </g>
+  <path d="M160 180 C320 340 540 260 720 380 C900 500 1040 360 1120 440" fill="none" stroke="url(#ribbonPink)" stroke-width="60" stroke-linecap="round" opacity="0.8"/>
+  <path d="M120 260 C280 360 500 320 680 440 C860 560 1000 420 1120 500" fill="none" stroke="url(#ribbonGold)" stroke-width="50" stroke-linecap="round" opacity="0.7"/>
+  <path d="M200 360 C360 440 560 420 760 520 C920 600 1080 520 1160 600" fill="none" stroke="url(#ribbonTeal)" stroke-width="42" stroke-linecap="round" opacity="0.65"/>
+  <circle cx="260" cy="420" r="40" fill="#fbcfe8" opacity="0.6"/>
+  <circle cx="520" cy="540" r="34" fill="#fef3c7" opacity="0.5"/>
+  <circle cx="880" cy="360" r="36" fill="#bae6fd" opacity="0.5"/>
+</svg>

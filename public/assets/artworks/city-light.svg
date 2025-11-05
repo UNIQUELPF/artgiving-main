@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">City Light Placeholder</title>
+  <desc id="desc">Night city light installation placeholder for “静夜城光”.</desc>
+  <defs>
+    <linearGradient id="city-light-sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020617" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#city-light-sky)" />
+  <g fill="#1e293b">
+    <rect x="140" y="280" width="200" height="360" rx="24" />
+    <rect x="380" y="220" width="220" height="420" rx="24" />
+    <rect x="660" y="320" width="160" height="320" rx="20" />
+    <rect x="860" y="240" width="200" height="400" rx="24" />
+  </g>
+  <path d="M200 160 L520 520" stroke="#38bdf8" stroke-width="90" stroke-linecap="round" stroke-opacity="0.35" />
+  <path d="M520 140 L860 520" stroke="#f472b6" stroke-width="90" stroke-linecap="round" stroke-opacity="0.35" />
+</svg>

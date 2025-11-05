@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" role="img" aria-labelledby="title desc">
+  <title id="title">Zhao Anqi Portrait</title>
+  <desc id="desc">Warm-toned abstract portrait placeholder.</desc>
+  <defs>
+    <linearGradient id="portrait-warm" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+  </defs>
+  <rect width="320" height="360" rx="28" fill="#fee2e2"/>
+  <circle cx="160" cy="124" r="68" fill="url(#portrait-warm)" opacity="0.85"/>
+  <path d="M64 288 Q160 236 256 288" stroke="#fb7185" stroke-width="28" stroke-linecap="round" fill="none" opacity="0.5"/>
+  <circle cx="132" cy="118" r="12" fill="#fff7ed"/>
+  <circle cx="188" cy="118" r="12" fill="#fff7ed"/>
+  <path d="M134 168 Q160 188 186 168" stroke="#fff7ed" stroke-width="12" stroke-linecap="round" fill="none" opacity="0.7"/>
+</svg>

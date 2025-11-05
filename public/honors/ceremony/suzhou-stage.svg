@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+  <title id="title">Suzhou River Award Stage</title>
+  <desc id="desc">Stylized award stage with river-inspired lighting.</desc>
+  <rect width="960" height="540" fill="#0f172a"/>
+  <path d="M0 360 Q240 300 480 340 Q720 380 960 320 L960 540 L0 540 Z" fill="#1d4ed8" opacity="0.5"/>
+  <path d="M0 400 Q240 360 480 380 Q720 400 960 360 L960 540 L0 540 Z" fill="#38bdf8" opacity="0.35"/>
+  <path d="M200 140 L280 300 H120 Z" fill="#facc15" opacity="0.7"/>
+  <path d="M480 100 L560 300 H400 Z" fill="#fb7185" opacity="0.6"/>
+  <path d="M760 140 L840 300 H680 Z" fill="#38bdf8" opacity="0.6"/>
+  <circle cx="480" cy="120" r="80" fill="#c084fc" opacity="0.4"/>
+</svg>

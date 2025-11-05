@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 320" role="img" aria-labelledby="title desc">
+  <title id="title">Riverlight Trophy</title>
+  <desc id="desc">Stylized trophy with wave motif.</desc>
+  <rect width="220" height="320" rx="32" fill="#0f172a" opacity="0.05"/>
+  <path d="M60 240 L160 240 L140 280 H80 Z" fill="#94a3b8"/>
+  <path d="M90 240 C70 200 70 130 110 110 C158 88 170 170 150 240 Z" fill="#38bdf8" opacity="0.8"/>
+  <path d="M110 80 C120 120 120 160 100 200" stroke="#bae6fd" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="110" cy="70" r="24" fill="#bae6fd"/>
+</svg>

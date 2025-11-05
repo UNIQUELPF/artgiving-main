@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Charity Auction Spotlight</title>
+  <desc id="desc">Vibrant spotlight effect representing a charity auction stage.</desc>
+  <defs>
+    <radialGradient id="ca-bg" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fb923c"/>
+    </radialGradient>
+    <linearGradient id="ca-floor" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#ca-bg)"/>
+  <path d="M0 420 L1200 420 L1200 720 L0 720 Z" fill="url(#ca-floor)"/>
+  <ellipse cx="600" cy="460" rx="360" ry="120" fill="#f59e0b" opacity="0.35"/>
+  <path d="M240 60 L560 420 L240 420 Z" fill="#fef3c7" opacity="0.35"/>
+  <path d="M960 60 L640 420 L960 420 Z" fill="#fde68a" opacity="0.35"/>
+  <circle cx="600" cy="200" r="160" fill="#fef3c7" opacity="0.55"/>
+  <circle cx="600" cy="200" r="110" fill="#f97316" opacity="0.35"/>
+</svg>

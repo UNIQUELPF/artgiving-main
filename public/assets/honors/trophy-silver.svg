@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-labelledby="title desc">
+  <title id="title">Silver Trophy Placeholder</title>
+  <desc id="desc">Silver award placeholder icon.</desc>
+  <defs>
+    <linearGradient id="silverGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cbd5f5" />
+      <stop offset="100%" stop-color="#94a3b8" />
+    </linearGradient>
+  </defs>
+  <rect width="320" height="320" fill="#f1f5f9" rx="32" />
+  <path d="M90 90 H230 V150 C230 200 195 230 160 230 C125 230 90 200 90 150 Z" fill="url(#silverGradient)" />
+  <rect x="135" y="230" width="50" height="35" fill="#cbd5f5" />
+  <rect x="110" y="270" width="100" height="18" fill="#94a3b8" opacity="0.6" />
+</svg>
