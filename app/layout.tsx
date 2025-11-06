@@ -1,5 +1,5 @@
 // app/layout.tsx
-import { Geist, Geist_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { ThemeProvider } from "./_components/theme-provider";
 import { LocaleProvider } from "./i18n/locale-context";
@@ -7,14 +7,26 @@ import { getRequestedLocale } from "./i18n/get-locale";
 import { getMessages } from "./i18n/messages";
 import { localeMeta } from "./i18n/config";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const inter = localFont({
+  src: [
+    {
+      path: "../public/fonts/Inter-Regular.woff2",
+      weight: "400",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/Inter-SemiBold.woff2",
+      weight: "600",
+      style: "normal",
+    },
+    {
+      path: "../public/fonts/Inter-Bold.woff2",
+      weight: "700",
+      style: "normal",
+    },
+  ],
+  variable: "--font-inter",
+  display: "swap",
 });
 
 export default async function RootLayout({
@@ -27,8 +39,8 @@ export default async function RootLayout({
   const htmlLang = localeMeta[locale]?.htmlLang ?? "zh-Hans";
 
   return (
-    <html lang={htmlLang} data-theme="light">
-      <body className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    <html lang={htmlLang} suppressHydrationWarning>
+      <body className={`${inter.className} ${inter.variable} antialiased`}>
         <LocaleProvider locale={locale} messages={messages}>
           <ThemeProvider>{children}</ThemeProvider>
         </LocaleProvider>

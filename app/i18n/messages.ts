@@ -4,8 +4,8 @@ import { localized, resolveLocalizedValue, type ResolvedLocaleValue } from "./lo
 const baseMessages = {
   common: {
     site: {
-      name: localized("国际慈善艺术家协会", "International Philanthropic Artists Association"),
-      shortName: localized("International Philanthropic Artists Association", "国际慈善艺术家协会"),
+      name: localized("国际慈善艺术家协会", "International Charity Artists Association"),
+      shortName: localized("International Charity Artists Association", "国际慈善艺术家协会"),
       description: localized(
         "我们连接艺术与公益，让青年艺术家的作品在国际舞台上持续闪耀并支持社会行动。",
         "We connect art with philanthropy so emerging Chinese artists can shine globally while sustaining social impact initiatives.",
@@ -34,12 +34,12 @@ const baseMessages = {
     footer: {
       copyright: localized(
         "© 国际慈善艺术家协会。保留所有权利。",
-        "© International Philanthropic Artists Association. All rights reserved.",
+        "© International Charity Artists Association. All rights reserved.",
       ),
     },
   },
   home: {
-    heroBadge: localized("国际慈善艺术家协会", "International Philanthropic Artists Association"),
+    heroBadge: localized("国际慈善艺术家协会", "International Charity Artists Association"),
     heroImageAlt: localized(
       "让中国艺术走向世界，让艺术成为推动公益的力量",
       "Bring Chinese art to the world; let art become a force for good.",
@@ -116,11 +116,11 @@ const baseMessages = {
     metadata: {
       notFoundTitle: localized(
         "艺术品未找到 | 国际慈善艺术家协会",
-        "Artwork Not Found | International Philanthropic Artists Association",
+        "Artwork Not Found | International Charity Artists Association",
       ),
       listTitle: localized(
         "艺术作品 | 国际慈善艺术家协会",
-        "Artworks | International Philanthropic Artists Association",
+        "Artworks | International Charity Artists Association",
       ),
       listDescription: localized(
         "欣赏青年艺术家的精选作品，了解每件作品背后的公益故事与申购信息。",
@@ -194,7 +194,7 @@ const baseMessages = {
   artists: {
     list: {
       metadata: {
-        title: localized("艺术家 | 国际慈善艺术家协会", "Artists | International Philanthropic Artists Association"),
+        title: localized("艺术家 | 国际慈善艺术家协会", "Artists | International Charity Artists Association"),
         description: localized(
           "认识与协会合作的青年艺术家，他们通过艺术实践推动公益行动。",
           "Meet the emerging artists partnering with us to turn creative practice into social impact.",
@@ -211,7 +211,7 @@ const baseMessages = {
     detail: {
       metadata: {
         title: localized("{name} | 艺术家档案", "{name} | Artist Profile"),
-        notFoundTitle: localized("艺术家未找到 | 国际慈善艺术家协会", "Artist Not Found | International Philanthropic Artists Association"),
+        notFoundTitle: localized("艺术家未找到 | 国际慈善艺术家协会", "Artist Not Found | International Charity Artists Association"),
       },
       backToList: localized("← 返回艺术家列表", "← Back to artist list"),
       contactEmailLabel: localized("联系邮箱：", "Email: "),
@@ -226,7 +226,7 @@ const baseMessages = {
   charities: {
     list: {
       metadata: {
-        title: localized("慈善机构 | 国际慈善艺术家协会", "Charity Partners | International Philanthropic Artists Association"),
+        title: localized("慈善机构 | 国际慈善艺术家协会", "Charity Partners | International Charity Artists Association"),
         description: localized(
           "了解与协会携手的公益机构，共同推动艺术驱动的社会影响力。",
           "Meet the partner organizations working with us to amplify art-led social impact.",
@@ -244,7 +244,7 @@ const baseMessages = {
     detail: {
       metadata: {
         title: localized("{name} | 慈善机构档案", "{name} | Partner Profile"),
-        notFoundTitle: localized("机构未找到 | 国际慈善艺术家协会", "Organization Not Found | International Philanthropic Artists Association"),
+        notFoundTitle: localized("机构未找到 | 国际慈善艺术家协会", "Organization Not Found | International Charity Artists Association"),
       },
       backToList: localized("← 返回机构列表", "← Back to organization list"),
       foundedRegionLabel: localized("成立年份 {year} · 服务区域 {region}", "Founded {year} · Serving {region}"),
@@ -260,7 +260,7 @@ const baseMessages = {
   donations: {
     list: {
       metadata: {
-        title: localized("捐赠计划 | 国际慈善艺术家协会", "Giving Programs | International Philanthropic Artists Association"),
+        title: localized("捐赠计划 | 国际慈善艺术家协会", "Giving Programs | International Charity Artists Association"),
         description: localized(
           "了解正在进行的公益项目，查看资金用途与进展，在线完成捐赠并获取凭证。",
           "Explore current philanthropic initiatives, review how funds are used, and complete your gift with an instant receipt.",
@@ -285,7 +285,7 @@ const baseMessages = {
     },
     checkout: {
       metadata: {
-        title: localized("完成捐赠 | 国际慈善艺术家协会", "Complete Your Donation | International Philanthropic Artists Association"),
+        title: localized("完成捐赠 | 国际慈善艺术家协会", "Complete Your Donation | International Charity Artists Association"),
         description: localized(
           "填写捐赠信息、确认收款方并上传付款凭证。我们将通过邮箱发送捐赠凭证与发票/收据。",
           "Share your donation details, confirm the payee, and attach proof of payment. We'll email your receipt and invoice promptly.",
@@ -308,7 +308,7 @@ const baseMessages = {
       payment: {
         heading: localized("收款信息", "Payee Information"),
         payeeLabel: localized("收款方", "Payee"),
-        payeeValue: localized("国际慈善艺术家协会（Artgiving Institute）", "International Philanthropic Artists Association (Artgiving Institute)"),
+        payeeValue: localized("国际慈善艺术家协会（Artgiving Institute）", "International Charity Artists Association (Artgiving Institute)"),
         accountLabel: localized("收款账号", "Account"),
         accountValue: localized("1234 5678 9012 3456", "1234 5678 9012 3456"),
         bankLabel: localized("开户行", "Bank"),
@@ -385,7 +385,7 @@ const baseMessages = {
   },
   honors: {
     metadata: {
-      title: localized("荣誉与奖项 | 国际慈善艺术家协会", "Honors & Awards | International Philanthropic Artists Association"),
+      title: localized("荣誉与奖项 | 国际慈善艺术家协会", "Honors & Awards | International Charity Artists Association"),
       description: localized(
         "回顾协会历次荣誉与奖项，了解获奖作品、艺术家与公益合作成果。",
         "Explore how art-driven philanthropy has been celebrated through past awards, artists, and collaborative impact.",
@@ -412,7 +412,7 @@ const baseMessages = {
   },
   news: {
     metadata: {
-      title: localized("新闻资讯 | 国际慈善艺术家协会", "News & Updates | International Philanthropic Artists Association"),
+      title: localized("新闻资讯 | 国际慈善艺术家协会", "News & Updates | International Charity Artists Association"),
       description: localized(
         "了解协会最新的展览动态、公益项目与合作伙伴消息，关注艺术推动公益的故事。",
         "Stay up to date on exhibitions, philanthropic programs, and partner collaborations that show art igniting change.",
@@ -430,8 +430,8 @@ const baseMessages = {
     },
     detail: {
       metadata: {
-        notFoundTitle: localized("新闻未找到 | 国际慈善艺术家协会", "Article Not Found | International Philanthropic Artists Association"),
-        titleSuffix: localized(" | 国际慈善艺术家协会", " | International Philanthropic Artists Association"),
+        notFoundTitle: localized("新闻未找到 | 国际慈善艺术家协会", "Article Not Found | International Charity Artists Association"),
+        titleSuffix: localized(" | 国际慈善艺术家协会", " | International Charity Artists Association"),
       },
       backToList: localized("← 返回新闻列表", "← Back to news"),
       badge: localized("新闻资讯", "News"),
@@ -442,7 +442,7 @@ const baseMessages = {
   },
   certificates: {
     metadata: {
-      title: localized("证书查询 | 国际慈善艺术家协会", "Certificate Lookup | International Philanthropic Artists Association"),
+      title: localized("证书查询 | 国际慈善艺术家协会", "Certificate Lookup | International Charity Artists Association"),
       description: localized(
         "输入证书编号即可查询颁发记录，包括证书名称、等级、颁发机构与时间等详细信息。",
         "Enter a certificate number to view its record, including title, level, issuing organization, and date.",
@@ -452,8 +452,8 @@ const baseMessages = {
       badge: localized("证书查询", "Certificate Lookup"),
       heading: localized("查看协会颁发的荣誉证书", "Browse certificates issued by the Association"),
       description: localized(
-        "目前为演示数据，后续接入 Supabase 与对象存储后将展示真实证书记录。",
-        "Demo data shown for now—real certificates will appear once Supabase and storage integrations are live.",
+        "",
+        "",
       ),
     },
     search: {

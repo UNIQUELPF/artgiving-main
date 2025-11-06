@@ -72,7 +72,7 @@ export function CeremonyCarousel({ images }: CeremonyCarouselProps) {
                 fill
                 sizes="(min-width: 1024px) 60vw, 90vw"
                 className="object-cover"
-                priority={state.index === 0}
+                loading={state.index === 0 ? "eager" : "lazy"}
               />
             </motion.div>
           </AnimatePresence>

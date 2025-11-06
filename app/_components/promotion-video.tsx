@@ -1,10 +1,10 @@
 'use client';
 
-import { useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 
 import { useTranslations } from "../i18n/use-translations";
 
-export function PromotionVideo() {
+export default function PromotionVideo() {
   const [muted, setMuted] = useState(true);
   const [isPlaying, setIsPlaying] = useState(true);
   const [isLoading, setIsLoading] = useState(true);
@@ -42,8 +42,41 @@ export function PromotionVideo() {
     });
   };
 
+  const attemptPlay = useCallback(() => {
+    const video = videoRef.current;
+    if (!video) {
+      return;
+    }
+    video
+      .play()
+      .then(() => setIsPlaying(true))
+      .catch(() => setIsPlaying(false));
+  }, []);
+
+  const markReady = useCallback(() => {
+    setIsLoading(false);
+    setIsPlaying(!(videoRef.current?.paused ?? true));
+  }, []);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) {
+      return;
+    }
+    if (video.readyState >= HTMLMediaElement.HAVE_ENOUGH_DATA) {
+      markReady();
+      attemptPlay();
+    }
+  }, [attemptPlay, markReady]);
+
+  const handleCanPlay = useCallback(() => {
+    markReady();
+    attemptPlay();
+  }, [attemptPlay, markReady]);
+
   return (
-    <div className="relative mx-auto mb-10 w-full max-w-6xl overflow-hidden rounded-3xl border border-foreground/10 bg-background/80 shadow-[0_35px_90px_-60px_rgba(23,23,23,0.7)] backdrop-blur touch-pan-y">
+    <div className="container-responsive mb-10">
+      <div className="relative overflow-hidden rounded-3xl border border-foreground/10 bg-background/80 shadow-[0_35px_90px_-60px_rgba(23,23,23,0.7)] backdrop-blur touch-pan-y">
       <video
         ref={videoRef}
         src="/promotion.mp4"
@@ -52,8 +85,11 @@ export function PromotionVideo() {
         controls={false}
         muted={muted}
         loop
+        preload="none"
         className="h-auto w-full"
-        onLoadedData={() => setIsLoading(false)}
+        onLoadedData={markReady}
+        onCanPlay={handleCanPlay}
+        onPlay={markReady}
         onClick={togglePlay}
       />
       {isLoading && (
@@ -65,11 +101,11 @@ export function PromotionVideo() {
       <button
         type="button"
         onClick={toggleMute}
-      className="pointer-events-auto absolute bottom-6 right-6 inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-background/80 px-4 py-2 text-xs font-semibold text-foreground shadow-sm transition hover:border-foreground/40 hover:bg-background/90"
-    >
-      <span aria-hidden>{muted ? "🔇" : "🔊"}</span>
-      {muted ? mediaTexts.unmute : mediaTexts.mute}
-    </button>
+        className="pointer-events-auto absolute bottom-6 right-6 inline-flex items-center gap-2 rounded-full border border-foreground/20 bg-background/80 px-4 py-2 text-xs font-semibold text-foreground shadow-sm transition hover:border-foreground/40 hover:bg-background/90"
+      >
+        <span aria-hidden>{muted ? "🔇" : "🔊"}</span>
+        {muted ? mediaTexts.unmute : mediaTexts.mute}
+      </button>
       <div className="pointer-events-none absolute inset-0 flex items-center justify-center">
         <div
           className={`flex h-16 w-16 items-center justify-center rounded-full bg-background/70 text-2xl text-foreground shadow-lg transition ${
@@ -78,6 +114,7 @@ export function PromotionVideo() {
         >
           ▶
         </div>
+      </div>
       </div>
     </div>
   );

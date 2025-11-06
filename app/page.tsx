@@ -3,9 +3,11 @@ import Link from "next/link";
 
 import { ExhibitionCarousel } from "./_components/exhibition-carousel";
 import { PageShell } from "./_components/page-shell";
-import { PromotionVideo } from "./_components/promotion-video";
+import { PromotionVideoWrapper } from "./_components/promotion-video-wrapper";
 import { getRequestedLocale } from "./i18n/get-locale";
 import { getMessages } from "./i18n/messages";
+
+export const revalidate = 600;
 
 export default async function Home() {
   const locale = await getRequestedLocale();
@@ -13,8 +15,8 @@ export default async function Home() {
   return (
     <PageShell>
       <main className="space-y-0">
-        <PromotionVideo />
-        <section className="mx-auto flex min-h-screen max-w-5xl flex-col justify-center gap-12 px-6 py-20 sm:px-8 lg:px-12">
+        <PromotionVideoWrapper />
+        <section className="container-responsive flex min-h-screen flex-col justify-center gap-12 py-20">
           <div className="space-y-6 text-balance text-center md:text-left">
             <p className="inline-flex items-center gap-2 rounded-full bg-foreground/[0.08] px-4 py-2 text-xs font-medium uppercase tracking-[0.32em] text-foreground/80 dark:bg-foreground/10 dark:text-foreground/70">
               {home.heroBadge}
@@ -26,7 +28,7 @@ export default async function Home() {
                 width={1200}
                 height={240}
                 className="h-auto w-full rounded-3xl border border-foreground/10 shadow-sm"
-                priority
+                loading="lazy"
               />
             </div>
             <p className="text-lg leading-relaxed text-foreground/80 sm:text-xl">

@@ -110,7 +110,7 @@ export function ExhibitionCarousel({
   const activeExhibition = exhibitions[index];
 
   return (
-    <section className="mx-auto w-full max-w-6xl space-y-8 px-6 py-14 sm:px-8 lg:px-12">
+    <section className="container-responsive space-y-8 py-14">
       <div className="flex flex-col items-center justify-between gap-4 md:flex-row md:gap-6">
         <div>
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-foreground/60 dark:text-foreground/70">
@@ -160,7 +160,7 @@ export function ExhibitionCarousel({
                   fill
                   sizes="(min-width: 1024px) 60vw, 100vw"
                   className="object-cover"
-                  priority
+                  loading={index === 0 ? "eager" : "lazy"}
                 />
               </motion.div>
             </AnimatePresence>

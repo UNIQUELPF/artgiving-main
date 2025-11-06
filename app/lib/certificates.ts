@@ -37,7 +37,7 @@ const certificatesData: readonly CertificateBase[] = [
     level: localized("金奖", "Gold Award"),
     issuedBy: localized(
       "国际慈善艺术家协会 × 河光公益基金会",
-      "International Philanthropic Artists Association × Riverlight Foundation",
+      "International Charity Artists Association × Riverlight Foundation",
     ),
     issuedAt: "2024-09-18",
     holderName: localized("林晓岩", "Lin Xiaoyan"),
@@ -60,7 +60,7 @@ const certificatesData: readonly CertificateBase[] = [
     level: localized("银奖", "Silver Award"),
     issuedBy: localized(
       "国际慈善艺术家协会 × 河光公益基金会",
-      "International Philanthropic Artists Association × Riverlight Foundation",
+      "International Charity Artists Association × Riverlight Foundation",
     ),
     issuedAt: "2024-09-18",
     holderName: localized("周寅珏", "Zhou Yinjue"),
@@ -83,7 +83,7 @@ const certificatesData: readonly CertificateBase[] = [
     level: localized("金奖", "Gold Award"),
     issuedBy: localized(
       "国际慈善艺术家协会 × 和鸣家园公益计划",
-      "International Philanthropic Artists Association × Harmony Home Initiative",
+      "International Charity Artists Association × Harmony Home Initiative",
     ),
     issuedAt: "2023-11-12",
     holderName: localized("赵安祺", "Zhao Anqi"),
@@ -106,7 +106,7 @@ const certificatesData: readonly CertificateBase[] = [
     level: localized("特别奖", "Special Mention"),
     issuedBy: localized(
       "国际慈善艺术家协会 × 和鸣家园公益计划",
-      "International Philanthropic Artists Association × Harmony Home Initiative",
+      "International Charity Artists Association × Harmony Home Initiative",
     ),
     issuedAt: "2023-11-12",
     holderName: localized("刘婧仪", "Liu Jingyi"),

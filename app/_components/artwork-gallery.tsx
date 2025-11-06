@@ -119,7 +119,7 @@ export function ArtworkGallery() {
   return (
     <section
       id="gallery"
-      className="mx-auto w-full max-w-6xl space-y-10 px-6 py-24 sm:px-8 lg:px-12"
+      className="container-responsive space-y-10 py-24"
     >
       <div className="space-y-4 text-center md:text-left">
         <p className="text-xs font-medium uppercase tracking-[0.28em] text-foreground/60 dark:text-foreground/70">
@@ -242,7 +242,7 @@ export function ArtworkGallery() {
                       fill
                       sizes="(min-width: 1280px) 32vw, (min-width: 768px) 45vw, 90vw"
                       className="object-cover transition duration-500 group-hover:scale-[1.02]"
-                      priority={priority}
+                      loading={priority ? "eager" : "lazy"}
                     />
                   </Link>
                 </div>

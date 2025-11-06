@@ -68,7 +68,7 @@ export default async function CharityDetailPage({ params }: CharityPageProps) {
 
   return (
     <PageShell>
-      <main className="mx-auto w-full max-w-5xl px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+      <main className="container-responsive pt-14 pb-16">
         <div className="mb-10 flex flex-wrap items-center justify-between gap-4 text-sm text-foreground/60">
           <Link
             href="/charities"
@@ -90,7 +90,7 @@ export default async function CharityDetailPage({ params }: CharityPageProps) {
                 fill
                 sizes="128px"
                 className="object-contain p-5"
-                priority
+                loading="lazy"
               />
             </div>
             <div className="space-y-2">

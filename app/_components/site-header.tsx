@@ -23,7 +23,7 @@ export function SiteHeader() {
       data-site-header
       className="fixed inset-x-0 top-0 z-40 border-b border-foreground/15 bg-background/75 shadow-[0_10px_35px_-25px_rgba(15,23,42,0.45)] backdrop-blur-md supports-[backdrop-filter]:bg-background/65"
     >
-      <div className="mx-auto w-full max-w-6xl px-6 pb-6 pt-8 sm:px-8 lg:px-12">
+      <div className="container-responsive pb-6 pt-8">
         <div className="flex flex-wrap items-start gap-4 sm:gap-6">
           <Link
             href="/"

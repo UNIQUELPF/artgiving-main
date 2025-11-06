@@ -78,7 +78,7 @@ export default async function ArtworkDetailPage({ params }: ArtworkPageProps) {
   return (
     <PageShell>
       <main>
-        <div className="mx-auto w-full max-w-5xl px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+        <div className="container-responsive pt-14 pb-16">
           <div className="mb-8 flex items-center gap-4 text-sm text-foreground/60">
             <Link
               href="/"
@@ -103,7 +103,7 @@ export default async function ArtworkDetailPage({ params }: ArtworkPageProps) {
                   fill
                   sizes="(min-width: 1024px) 60vw, 100vw"
                   className="object-cover"
-                  priority
+                  loading="lazy"
                 />
                 <span
                   className={`absolute left-6 top-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.2em] ${statusColor}`}

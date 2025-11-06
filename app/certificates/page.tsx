@@ -22,7 +22,7 @@ export default async function CertificatesPage() {
 
   return (
     <PageShell>
-      <main className="mx-auto w-full max-w-5xl space-y-10 px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+      <main className="container-responsive space-y-10 pt-14 pb-16">
         <header className="space-y-4 text-center md:text-left">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-foreground/60">
             {copy.badge}
@@ -30,7 +30,9 @@ export default async function CertificatesPage() {
           <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
             {copy.heading}
           </h1>
-          <p className="text-base text-foreground/70 sm:text-lg">{copy.description}</p>
+          {copy.description && (
+            <p className="text-base text-foreground/70 sm:text-lg">{copy.description}</p>
+          )}
         </header>
 
         <CertificateSearch />

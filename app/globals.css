@@ -1,27 +1,30 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fefcf8;
-  --foreground: #111827;
+  --background: #050212;
+  --foreground: #f4f4f6;
   --page-shell-content-padding: 8rem;
   --page-shell-gap-after-header: 2rem;
+  color-scheme: dark;
 }
 
 :root[data-theme="light"] {
   --background: #fefcf8;
   --foreground: #111827;
+  color-scheme: light;
 }
 
 :root[data-theme="dark"] {
   --background: #050212;
   --foreground: #f4f4f6;
+  color-scheme: dark;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter, "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+  --font-mono: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 }
 
 body {
@@ -29,6 +32,26 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans), "Helvetica Neue", Arial, sans-serif;
   transition: background-color 200ms ease, color 200ms ease;
+}
+
+.container-responsive {
+  width: 100%;
+  max-width: min(1400px, calc(100% - 1rem));
+  margin-inline: auto;
+  padding-inline: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .container-responsive {
+    max-width: min(1500px, calc(100% - 1.5rem));
+    padding-inline: 1.25rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-responsive {
+    padding-inline: 2rem;
+  }
 }
 
 @media (min-width: 640px) {

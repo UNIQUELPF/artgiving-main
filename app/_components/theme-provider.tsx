@@ -8,6 +8,10 @@ import {
   useMemo,
   useState,
 } from "react";
+import {
+  ThemeProvider as NextThemesProvider,
+  useTheme as useNextTheme,
+} from "next-themes";
 
 type Theme = "light" | "dark";
 
@@ -19,56 +23,52 @@ type ThemeContextValue = {
 };
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
-const STORAGE_KEY = "artgiving-theme";
 
 type ThemeProviderProps = {
   children: React.ReactNode;
 };
 
 export function ThemeProvider({ children }: ThemeProviderProps) {
-  const [theme, setThemeState] = useState<Theme>("light");
-  const [isReady, setIsReady] = useState(false);
+  return (
+    <NextThemesProvider
+      attribute="data-theme"
+      defaultTheme="dark"
+      enableSystem
+      disableTransitionOnChange
+      storageKey="artgiving-theme"
+    >
+      <ThemeBridge>{children}</ThemeBridge>
+    </NextThemesProvider>
+  );
+}
+
+function ThemeBridge({ children }: ThemeProviderProps) {
+  const { theme, resolvedTheme, setTheme, systemTheme } = useNextTheme();
+  const [mounted, setMounted] = useState(false);
 
   useEffect(() => {
-    const root = document.documentElement;
-    const stored = (localStorage.getItem(STORAGE_KEY) as Theme | null) ?? null;
-    const systemPrefersDark = window.matchMedia(
-      "(prefers-color-scheme: dark)",
-    ).matches;
-    const initialTheme = stored ?? (systemPrefersDark ? "dark" : "light");
-    setThemeState(initialTheme);
-    root.dataset.theme = initialTheme;
-    setIsReady(true);
+    setMounted(true);
   }, []);
 
-  useEffect(() => {
-    if (!isReady) {
-      return;
-    }
-    const root = document.documentElement;
-    root.dataset.theme = theme;
-    localStorage.setItem(STORAGE_KEY, theme);
-  }, [isReady, theme]);
-
-  const setTheme = useCallback((value: Theme) => {
-    setThemeState(value);
-  }, []);
+  const effectiveTheme = (resolvedTheme ?? systemTheme ?? theme ?? "dark") as Theme;
 
   const toggleTheme = useCallback(() => {
-    setThemeState((current) => (current === "light" ? "dark" : "light"));
-  }, []);
+    setTheme(effectiveTheme === "dark" ? "light" : "dark");
+  }, [effectiveTheme, setTheme]);
 
-  const value = useMemo(
+  const value = useMemo<ThemeContextValue>(
     () => ({
-      theme,
-      setTheme,
+      theme: effectiveTheme,
+      setTheme: (value: Theme) => setTheme(value),
       toggleTheme,
-      isReady,
+      isReady: mounted,
     }),
-    [isReady, setTheme, theme, toggleTheme],
+    [effectiveTheme, mounted, setTheme, toggleTheme],
   );
 
-  return <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>;
+  return (
+    <ThemeContext.Provider value={value}>{children}</ThemeContext.Provider>
+  );
 }
 
 export function useTheme() {

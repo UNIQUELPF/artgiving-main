@@ -25,7 +25,7 @@ export default async function CharitiesIndexPage() {
 
   return (
     <PageShell>
-      <main className="mx-auto w-full max-w-6xl px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+      <main className="container-responsive pt-14 pb-16">
         <div className="space-y-4 text-center md:text-left">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-foreground/60">
             {copy.badge}
@@ -54,7 +54,7 @@ export default async function CharitiesIndexPage() {
                   fill
                   sizes="112px"
                   className="object-contain p-4"
-                  priority
+                  loading="lazy"
                 />
               </Link>
               <div className="space-y-3 text-center md:text-left">

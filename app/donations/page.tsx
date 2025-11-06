@@ -24,7 +24,7 @@ export default async function DonationsPage() {
 
   return (
     <PageShell>
-      <main className="mx-auto w-full max-w-6xl space-y-12 px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+      <main className="container-responsive space-y-12 pt-14 pb-16">
         <header className="space-y-4 text-center md:text-left">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-foreground/60">
             {copy.badge}

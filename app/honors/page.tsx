@@ -26,7 +26,7 @@ export default async function HonorsPage() {
 
   return (
     <PageShell>
-      <main className="mx-auto w-full max-w-6xl px-6 pt-14 pb-16 sm:px-8 lg:px-12">
+      <main className="container-responsive pt-14 pb-16">
         <div className="-mt-6 mb-6 flex justify-end">
           <Link
             href="/certificates"

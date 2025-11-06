@@ -118,6 +118,7 @@ export default async function NewsDetailPage({ params }: NewsDetailPageProps) {
               width={1200}
               height={720}
               className="h-auto w-full object-cover"
+              loading="lazy"
             />
           </div>
           {alt ? (
